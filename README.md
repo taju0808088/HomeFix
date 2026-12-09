@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏠 HomeFix — Home Service Booking System
 
 **HomeFix** is a web-based home service booking system that helps users explore home services, view service providers, schedule bookings, and manage their bookings through a simple and user-friendly interface.
@@ -100,3 +101,7 @@ The objective of HomeFix is to demonstrate how a digital home service booking pl
 ---
 
 *HomeFix — Making home services easier to discover and book.* 🏠
+=======
+# HomeFix
+HomeFix is a Simple Home services Booking App
+>>>>>>> 1a6ca073188a421499343f7e15df9edf13ba584d
